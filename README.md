@@ -4,43 +4,154 @@
 
 # Bane's Lab
 
-**Systems architect, technical lead and R&D · Jay Baleine - Ostend, Belgium**
+**System and meta-system architect · Research & Development**
+
+Jay Baleine · Ostend, Belgium
 
 </div>
 
 ---
 
-I design and govern software systems: greenfield builds, legacy modernization, architectural refactoring and automation, in whatever language or domain the system calls for. Much of that code is now written by an LLM, so the other half of my work is the governance around it. I build automated checks that hold the architecture in place, keep complexity controlled and dependencies minimal, and context architectures that give a model structured project context as the system grows.
+I design, develop and govern systems, including the mechanisms through
+which those systems are understood, constructed, qualified, operated
+and developed further.
 
-I have been self-taught since 2012. I started in graphic design and moved through hardware, systems and software development to research on how to work with models.
+My work spans software architecture, computational systems, ontology,
+knowledge engineering, scientific experimentation, autonomous
+development, governance and reusable capability infrastructure.
+
+I approach systems through their underlying responsibilities,
+relationships, primitives and invariants rather than through
+particular languages, frameworks or application domains. The
+objective is to establish compositions that remain coherent,
+observable, adaptable and governable as their complexity grows.
+
+My current research and development concerns the integration of
+learning, reasoning, experimentation, simulation and architectural
+governance into operative systems. Knowledge, documentation,
+developmental methodology and the means of qualification are
+treated as constituents of the system rather than external
+descriptions of it.
+
+## Background
+
+Self-taught since 2012, beginning in graphic design and progressing
+through hardware, operating systems, software development and
+system architecture.
+
+My first software project emerged in September 2024 from a simple
+visual modification I could not implement myself. Seven days later, I had learned how to do it and released my own implementation:
+[LITE Regen Meter](https://github.com/Varietyz/literegenmeter).
+
+That initial undertaking developed into a continuing investigation
+of computation, architecture, information, cognition and the
+mechanisms through which understanding and competence develop.
+
+My work is driven by the investigation of deficiencies at their
+originating layer, the acquisition of underlying understanding,
+and the realization of that understanding as reusable capability.
 
 ## Work
 
-- **[Bane's Lab](https://banes-lab.com)** · System Architect. My own practice, a software and AI consultancy for the governance, design, development and transformation of software systems.
-- **[Kinsugi.ai](https://kinsugi.ai)** · Co-Founder. Platform architecture, ontology and knowledge engineering, and agent governance.
-- **[Beasr](https://beasr.world)** · Technical Lead. A relocation platform that brings the decisions and purchases of a home move into one place.
+- **[Bane's Lab](https://banes-lab.com)** · System Architect.
+  Independent research, architecture and technical consultancy
+  concerning the design, governance, reconstruction and development
+  of software and computational systems.
 
-## Projects
+- **[Kinsugi.ai](https://kinsugi.ai)** · Co-Founder.
+  Development of a governed, domain-agnostic capability platform
+  integrating reusable computational mechanisms, declarative
+  composition, knowledge infrastructure and autonomous development.
+
+## Research & Development
+
+### System Architecture
+
+Architecture derived from responsibilities, semantic relationships,
+integrity boundaries and computational primitives.
+
+Reusable capabilities compose into mechanisms, features, applications
+and entire systems. Their organization and realization are governed
+by their applicability rather than by their implementation language
+or domain.
+
+### Developmental Systems
+
+The development of systems in which observation, acquisition,
+reasoning, qualification, realization, regulation and learning
+participate in a continuous developmental process.
+
+The mechanisms of development are themselves subjects of
+development.
+
+### Ontology & Knowledge Engineering
+
+Structured representation of meaning, relationships, applicability,
+authority, evidence and qualification.
+
+Knowledge architectures connect governing understanding to its
+realizations and deliver relevant context when it becomes applicable
+to a decision or operation.
+
+### Computational Systems & Experimentation
+
+Investigation of computational responsibilities across algorithms,
+representations, execution mechanisms, languages, runtimes and
+physical substrates.
+
+Experimentation, simulation, measurement and falsification provide
+the means to qualify assumptions, compare realizations and
+investigate emergent behavior.
+
+### Governance & Autonomous Development
+
+Governance as an operative constituent of a system, regulating
+developmental and operational integrity independently of the
+participants performing the work.
+
+This includes architectural enforcement, participant coordination,
+context acquisition, dependency qualification, controlled succession,
+verification and continuous methodological development.
+
+## Published Work
 
 ### [Disciplined Methodology](https://github.com/Varietyz/Disciplined-AI-Software-Development)
 
-A method for building software with an LLM that writes most of the code. Its rules are held by automated checks instead of reminders, the project's state lives in files instead of chat history, and a claim about the code counts only once the developer or the model has read the file. It runs through six chapters: Start, Plan, Build, Verify, Collaborate and Ship. [banes-lab.com](https://banes-lab.com) serves every page as HTML, Markdown and JSON, so a model can fetch the chapter it needs while you work.
+A methodology for governed software development integrating
+architectural integrity, structured context acquisition,
+developmental planning, evidence-based qualification and
+automated enforcement.
+
+The methodology treats understanding, realization and verification
+as interdependent responsibilities of development.
+
+Its public presentation is available through
+[banes-lab.com](https://banes-lab.com), with HTML, Markdown and JSON
+representations for human and programmatic retrieval.
 
 ### [Pattern Abstract Grammar (PAG)](https://banes-lab.com/pag)
 
-A structured format for writing instructions to LLMs, defined by a formal grammar that is grounded in a reasoning ontology and published with a guide and a set of templates. I use it for agents, planning templates and validation gates, the parts of the work that have to run the same way every time.
+A formal representation for structured instructions, grounded in
+a reasoning ontology.
+
+PAG expresses relationships, conditions, constraints, responsibilities
+and operational intent in forms applicable to agent instruction,
+planning, context delivery and governance.
 
 ## Focus
 
-- Governed platform architecture
-- Knowledge ontologies and reasoning systems
-- AI agent governance
-- Polyglot quality infrastructure
-- Full-stack SaaS engineering
-- End-to-end DevOps
-- Application security and offensive testing
-- Documentation as code
-- Toolchain automation
+- System and meta-system architecture
+- Declarative and compositional systems
+- Ontology and epistemic infrastructure
+- Knowledge acquisition and contextual retrieval
+- Learning and developmental competence
+- Autonomous development and participant governance
+- Computational engines and reusable capabilities
+- Scientific experimentation and simulation
+- Language, syntax and semantic representation
+- Architectural qualification and structural integrity
+- Operating systems, runtimes and toolchains
+- Security, deployment and operational infrastructure
 
 <div align="center">
 
@@ -62,6 +173,7 @@ A structured format for writing instructions to LLMs, defined by a formal gramma
 <td width="50%">
 
 **AI & Prompt Engineering**
+
 - [AI Essentials Specialization](https://www.coursera.org/verify/specialization/BUGPH2YQZTAS) - *Google*
 - [Prompting Essentials Specialization](https://www.coursera.org/verify/specialization/MSWKC3G7TEVG) - *Google*
 - [Advanced Prompt Engineering for Everyone](https://www.coursera.org/verify/M5U34YB0Y59V) - *Vanderbilt University*
@@ -70,6 +182,7 @@ A structured format for writing instructions to LLMs, defined by a formal gramma
 <td width="50%">
 
 **Machine Learning & Development**
+
 - [Java in Machine Learning Specialization](https://coursera.org/verify/specialization/CDV1W0OIZ5WC) - *Board Infinity*
 - [Introduction to Structured Query Language (SQL)](https://www.coursera.org/verify/RLXFVTTOHSII) - *University of Michigan*
 
@@ -88,7 +201,7 @@ A structured format for writing instructions to LLMs, defined by a formal gramma
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/banes--lab.com-1f1f1f?style=for-the-badge&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAADAFBMVEVMaXECCR0VGB02ODsTFhsQEhQvMTQACReFe4QaGhoABTcyNTkHCxEOHEQeICUoJB4%2BQEQ6PUJuYUooKSwrLC%2BDdVk5Oz9wXjqJdlE1LySLeFVANiKMeFJRX3ismndcbJi5qIsdHBw3MCNiUTC7s6VbVUlVRy2XiGsHESNtZV6nk25mVTREPzSahFyqlWrLs4YnMUSGcUt3a1Q9NSXYy7NoZVqOelTXv5OStv%2Fp1KvawpidiWWZimtjXEp%2Fa0ZRRCx9bU2kjmCslGmcps0qKypqWT1pW0JGPCtLPihwYUJlWUermHOijmimsM2Hd1yJd1zS0s7t3sHd1s7x4MHex5zex5sAACNDOCSGbD4rKyo2NjYwMDBDQ0NFRUU%2FPz9HR0YyMTFBQUI0NDRnXU4lJSWBa0EuKiOBZjE4ODkiIiGysKytiDy6kz1DUls9PDs2Lh%2F%2F%2F%2F9eqtZgV0ZqWDdnuup3alO%2FlkE7OzvGnEg%2FOjV8aUUsLS4oJySnpJ89PkKCbUU7OjmffjlyWy3OoktpYVBDPjRgrNmKhnxmuOezsaxCc5COeVFuXTtMRThiUjQhHhmIbDO2kT5LdY15cGFIPCS%2FvLZisN6Qi4E5PD%2BLckOimotHboWuqaB2Yz9USztGREEkJiqvjUqUgmHEm0NHQDQ5NS42NC2yjDvRpE95YjI%2FREiRcTPi4N%2B3tKy0jUNiTyqvpZSDe240Q0xco80bFw9uY1RAWWgxKBxpv%2FBDdZNktOO0rqSggkenjV1YUEBfUzxwYkiBb06mgzxoXks4NjOCdVzbrlXjtFn0wF2KdE1QS0PpuV1oW0Lu7Oo%2FSU9cTS2Tj4gyLyvBuar3xGH4%2BPeZlIpQQynIx8SIgXS3kUVURy%2B9vb5KgqM7MiPm4NSZgVT%2F%2FfeFbkKpqqs8Z4Dm5%2BlRiapgWlDRz8zX1tNSkrk5XnOAbkqymWmXeTYqMDz9ymSmiVInKCj%2F2Gz07%2BbAp3bY0safm5aYjHfPx7huamK4n29xXjampaRXm8Pj4NtNhadZWiL9AAAAWXRSTlMAG%2Fz9%2Fv3%2BAQL%2BC%2F78GPv%2B%2FvyD%2Fvu0%2Fdnc%2FrP%2B4CTWF7f9cOhvb7WDJEay1UbS4u0a7IL%2BgkTR3wq05dPTceiD5%2BTTGvvVt4L%2Bt2%2FQ4BqEhEWERYTV1Af9948sEJsAAAAJcEhZcwAAA%2BgAAAPoAbV7UmsAAAPJSURBVDiNXVNlUFtZGP0SSN5L8KIFKtTdfd3ddzuT5OW9EOIhLiRE0EBwgmspVtwdWtptqcuWulFv2bZrXd%2F9tfPSdrez5%2F6595xz59755hwANxAUYMvnX2z9atu2L7d%2B9ukWABSB54HCRxs2%2F300t0ilKtLd%2BHXzhjcARZ%2BX0QWrb0T0%2B%2Fn5iUQihjft3T2rF6DwrwOFOXP3RHjT%2FuioGhurGusWedK8i76bO%2BeZA4VZsxMYVGnegO12abrtdo81SiqlRmXNnvXEgYDPC9lUgVWws%2F9S1VB%2Fui1PKhAIrAJq%2FIs%2BgJA6Elzta2GxWJa8dJkoqrTKynLD4vsoGAEEUHgpIYjD4fA4%2FLzTxZPS0x0i94nD4%2FCOLiQfobycQ2eT4E9elE0%2BTm8%2FZklkuxn6%2BKsUAJgR76WMi4uLw1ml5wo5%2FGMnO3Z5TexNlCjjlB5fzwBgho2H4DiOR%2FNjzhU3KhSs8%2BpLF2pTditxHA%2FRhjFhaVY05l6O326mSgYVyobrJxOamw%2FtxjEMq6lbCouzAgiMixETFeruRMKMK3oPqs%2B0HT9ca%2BdyiYC6xbDMEEAQBFGWevN6jrm18lRBwcQZdZ3p%2BLg%2FQRABB5fB6wfIHWH%2BU20YLKjUtJ5SJO74pb38cA3J%2Bhs%2BgFVafy5GsHvUFb2jen1fgaJV0Vuorric9YOdy7WnroLXtHYMi3ZMT5sfOO9VapwlfRqNV%2Fddw6Gf9tVg9pgPYaU2JBpjp94deKjvKxuqHE0rSXNea2hPN%2F38o7YsJHUlhO%2FzwKN5f32b82BUM1h2r0Sj0aRp2MXnO88eOeHhYQh2DxLn3Z%2B%2Bf2dY7ywZ1uv1zuFrjos9nWeP7PUgR7kiPlEiYZtlNsfDkcyRzMzMzJE7E6VXT5hqhWaJMn4FMENz6GwJ60CxzRDzFAMVVwuThDstfPqOUCbAK7ogHo8v0P4uy5DJMjIyMmQyW2G%2BsZHO5wdlvwMAlPmOQE5go1gsvHWrXCgUCsvLW9qM8l0WTmDDfAqZyHm6QJYgv94lb2pLjnW5jGJxrKspVvyY9aZuHqBk5Bbl%2BlqTYuUuo7zogjj%2Fm4gkY5M89nurb%2B4iMnKAAGV5LnVKXr8%2FOcko7upqcSUly%2Bv3z6TmLqeQOulYEqqjqpJFnozkFJMppYvhqWoRUXVvLXmik9%2FweU8405sqZQylpDSb%2FKKknt5Twrd9%2FqsWAtvfX1u9nkGj5XdeFtNojPXVaxduf3b%2FabnXrItMyL4ypVJNXcl%2BFLZuzf%2FqjaAIMDd%2BEr4pMnJT%2BMcbmW7CjX8AS3d98PjB6BUAAAAASUVORK5CYII%3D)](https://banes-lab.com)
+[![Website](https://img.shields.io/badge/banes--lab.com-1f1f1f?style=for-the-badge)](https://banes-lab.com)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jay@banes-lab.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jay-baleine)
 [![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/406828985696387081)
