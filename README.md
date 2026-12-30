@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://banes-lab.com"><img src="https://banes-lab.com/assets/animated_badge_logo.webp" alt="Bane's Lab" width="96" height="96" /></a>
+<a href="https://banes-lab.com"><img src="https://banes-lab.com/static/assets/site.portrait.asset.webp" alt="Bane's Lab" width="96" height="96" /></a>
 
 # Bane's Lab
 
